@@ -909,7 +909,7 @@
 	<string name="has_duration">"Dauer ist"</string>
 	<string name="filter_episode_title">"Nach Folgentitel filtern"</string>
 	<string name="filter_episode_duration">"Nach Folgendauer filtern"</string>
-	<string name="clear_the_recents_list_">"Letzte Liste leeren?"</string>
+	<string name="clear_the_recents_list_">Alle Folgen aus der Liste \"Letzte\" entfernen?</string>
 	<string name="clear_the_list">"Liste leeren"</string>
 	<string name="play_as_video">Als Video abspielen</string>
 	<string name="select_all_below">Alle unterhalb auswählen</string>
@@ -1377,5 +1377,5 @@
     <string name="set_sleep_timer_after_this_chapter">Einschlaf-Timer nach diesem Kapitel aktivieren</string>
     <string name="deleted_episodes">Gelöschte Folgen</string>
 	<string name="only_include_episodes_that_have_been_deleted_">Nur Folgen berücksichtigen, die gelöscht wurden.</string>
-	<string name="undo_delete_episode">Löschung von Folgen rückgängig machen</string>
+	<string name="undo_delete_episode">Folgenlöschung rückgängig machen</string>
 </resources>

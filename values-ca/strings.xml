@@ -375,7 +375,7 @@
     <string name="view_episode">"Veure episodi"</string>
     <string name="episode_url_has_been_copied_to_clipboard">"L'URL de l'episodi s'ha copiat al porta-retalls."</string>
     <string name="dim_screen">"Atenuar la pantalla"</string>
-    <string name="keep_screen_always_on">"Mantén la pantalla sempre activa."</string>
+    <string name="keep_screen_always_on">"Manté la pantalla sempre activa."</string>
     <string name="completed_downloads">"Completades"</string>
     <string name="top_charts">"Els més populars"</string>
     <string name="browse_top_charts">"Explora els més populars"</string>
@@ -1175,6 +1175,7 @@
     <string name="read_as_adj">"Llegit"</string>
     <string name="delete_selected_articles_">"Suprimir els articles seleccionats?"</string>
     <string name="reddit_app">"Reddit"</string>
+    <string name="threads_app">"Threads"</string>
     <string name="allow_the_app_to_create_detailed_app_log_">"Permet que l'aplicació creï un registre detallat de l'aplicació."</string>
     <string name="send_a_bug_report_with_app_log_">"Envia un informe d'error amb el registre de l'aplicació."</string>
     <string name="stop_updating_up_next_to_currently_playing_episode_list_or_playlist_">"Deixar d'actualitzar «A continuació» amb la llista d'episodis o la llista de reproducció que s'està reproduint?"</string>
@@ -1378,7 +1379,7 @@
     <string name="dynamic_now_playing_color">"Color dinàmic de «Reproduint ara»"</string>
     <string name="use_the_color_from_currently_playing_podcast_artwork_as_the_background_of_the_now_playing_screen_">"Utilitza el color de la imatge del podcast actualment en reproducció com a fons de la pantalla «Reproduint ara»."</string>
     <string name="set_sleep_timer_after_this_chapter">"Configura el temporitzador de repòs després d'aquest capítol"</string>
-    <string name="deleted_episodes">Deleted episodes</string>
-    <string name="only_include_episodes_that_have_been_deleted_">Only include episodes that have been deleted.</string>
-    <string name="undo_delete_episode">Undo delete episode</string>
+    <string name="deleted_episodes">"Episodis suprimits"</string>
+    <string name="only_include_episodes_that_have_been_deleted_">"Inclou només episodis que s'han suprimit."</string>
+    <string name="undo_delete_episode">"Desfer l'eliminació de l'episodi"</string>
 </resources>
